@@ -10,7 +10,7 @@ import ListaProdutos from './components/produto/listaProdutos/ListaProdutos';
 import FormProduto from './components/produto/formProduto/FormProduto';
 import DeletarProduto from './components/produto/deletarProduto/DeletarProduto';
 
-
+/*oi*/
 function App() {
   return (
     <>
@@ -22,7 +22,7 @@ function App() {
            
             <Route path="/home" element={<Home />} />
             <Route path="/categorias" element={<ListaCategorias />} />
-            <Route path="/cadastrarCategoria" element={<FormCategoria />} />
+            <Route path="/cadastrarCategoria" element={<FormCategoria />} /> 
             <Route path="/editarCategoria/:id" element={<FormCategoria />} />
             <Route path="/deletarCategoria/:id" element={<DeletarCategoria />} />
             <Route path="/produtos" element={<ListaProdutos />} />
