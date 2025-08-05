@@ -8,7 +8,7 @@ function Home() {
         <div className="container mx-auto flex flex-col md:flex-row justify-around items-center">
           <div className="flex flex-col justify-center">
             <h2 className="text-center text-4xl">Seja Bem Vinde!</h2>
-            <p>Expresse aqui seus pensamentos e opniões</p>
+            <p>Farmácia dos preços baixos</p>
             <div className="flex justify-around gap-4">
               <ModalProduto />
             </div>
