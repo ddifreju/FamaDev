@@ -13,7 +13,7 @@ function Navbar() {
   return (
     <>
       <div
-        className="w-full flex justify-center py-4 bg-sky-900 text-white"
+        className="w-full flex justify-center py-4 bg-pink-900 text-white"
       >
         <div className="container flex justify-between text-lg">
           <Link to='/home' className="font-bold font-mono text-2xl">FarmaDev</Link>
